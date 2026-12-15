@@ -1,0 +1,7 @@
+# ninja log v6
+62	1123	8190803493934571	CMakeFiles/TodoConsole.dir/category.cpp.obj	9026e707f12e1c69
+32	1611	8190803493641810	CMakeFiles/TodoConsole.dir/task.cpp.obj	5881f3952cb2f161
+80	1619	8190803494117940	CMakeFiles/TodoConsole.dir/reminder.cpp.obj	5d907ca8484d17ae
+22	1684	8190803493543277	CMakeFiles/TodoConsole.dir/main.cpp.obj	fea0166a850b6b52
+42	1781	8190803493734214	CMakeFiles/TodoConsole.dir/todolist.cpp.obj	f109ade1181e51d
+1781	1990	8190803511135159	TodoConsole.exe	e846c14c10ef1ff

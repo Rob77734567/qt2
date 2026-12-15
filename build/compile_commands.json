@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/labs/qt_5sem/qt2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -g -std=gnu++17 -o CMakeFiles\\TodoConsole.dir\\main.cpp.obj -c C:\\labs\\qt_5sem\\qt2\\main.cpp",
+  "file": "C:\\labs\\qt_5sem\\qt2\\main.cpp",
+  "output": "CMakeFiles\\TodoConsole.dir\\main.cpp.obj"
+},
+{
+  "directory": "C:/labs/qt_5sem/qt2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -g -std=gnu++17 -o CMakeFiles\\TodoConsole.dir\\task.cpp.obj -c C:\\labs\\qt_5sem\\qt2\\task.cpp",
+  "file": "C:\\labs\\qt_5sem\\qt2\\task.cpp",
+  "output": "CMakeFiles\\TodoConsole.dir\\task.cpp.obj"
+},
+{
+  "directory": "C:/labs/qt_5sem/qt2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -g -std=gnu++17 -o CMakeFiles\\TodoConsole.dir\\todolist.cpp.obj -c C:\\labs\\qt_5sem\\qt2\\todolist.cpp",
+  "file": "C:\\labs\\qt_5sem\\qt2\\todolist.cpp",
+  "output": "CMakeFiles\\TodoConsole.dir\\todolist.cpp.obj"
+},
+{
+  "directory": "C:/labs/qt_5sem/qt2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -g -std=gnu++17 -o CMakeFiles\\TodoConsole.dir\\category.cpp.obj -c C:\\labs\\qt_5sem\\qt2\\category.cpp",
+  "file": "C:\\labs\\qt_5sem\\qt2\\category.cpp",
+  "output": "CMakeFiles\\TodoConsole.dir\\category.cpp.obj"
+},
+{
+  "directory": "C:/labs/qt_5sem/qt2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -g -std=gnu++17 -o CMakeFiles\\TodoConsole.dir\\reminder.cpp.obj -c C:\\labs\\qt_5sem\\qt2\\reminder.cpp",
+  "file": "C:\\labs\\qt_5sem\\qt2\\reminder.cpp",
+  "output": "CMakeFiles\\TodoConsole.dir\\reminder.cpp.obj"
+}
+]

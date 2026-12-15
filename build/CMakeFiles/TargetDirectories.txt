@@ -1,0 +1,3 @@
+C:/labs/qt_5sem/qt2/build/CMakeFiles/TodoConsole.dir
+C:/labs/qt_5sem/qt2/build/CMakeFiles/edit_cache.dir
+C:/labs/qt_5sem/qt2/build/CMakeFiles/rebuild_cache.dir
